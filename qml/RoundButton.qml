@@ -1,7 +1,7 @@
 import QtQuick
 import Mosaic.Controls
 
-// Round outlined button (WP media controls). Pressed: white disc.
+// Round outlined button (WP media controls). Pressed: a disc in the text colour.
 Tilt {
     id: b
     property string icon
